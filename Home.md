@@ -1,5 +1,3 @@
-# README #
-
 ### Summary of ByParts ###
 
 This package extends xTensor by providing an easy interface for performing integrations by parts by moving derivatives, assuming that boundary terms may be neglected. 
