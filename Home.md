@@ -32,4 +32,4 @@ Before making substantial changes it would probably be advisable to email the au
 
 Author: Joseph Elliston. 
 
-Please email j.elliston@sussex.ac.uk with bugs/fixes/questions/comments.
+Please email jmelliston@gmail.com with bugs/fixes/questions/comments.
